@@ -20,7 +20,7 @@ from app.logger import (
     log_response,
     logger,
 )
-from app.models import URLCreate, URLDeleteResponse, URLResponse, URLUpdate
+from app.schemas import URLCreate, URLDeleteResponse, URLResponse, URLUpdate
 from app.shortener import (
     generate_unique_code,
     sanitize_url,
